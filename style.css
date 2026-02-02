@@ -1,0 +1,160 @@
+:root {
+    /*COLORI*/
+    --coloreBianco: hsl(0, 0%, 100%);
+    --coloreStone100: hsl(30, 54%, 90%);
+    --coloreStone150: hsl(30, 18%, 87%);
+    --coloreStone600: hsl(30, 10%, 34%);
+    --coloreStone900: hsl(24, 5%, 18%);
+    --coloreMarrone: hsl(14, 45%, 36%);
+    --coloreRose800: hsl(332, 51%, 32%);
+    --coloreRose50: hsl(330, 100%, 98%);
+
+    /*TIPOGRAFIA*/
+    --paragrafo: 16px;
+    --fontYoungSerif: "Young Serif", serif;
+    --fontOutfit: "Outfit", sans-serif;
+    --peso400: 400;
+    --peso600: 600;
+    --peso700: 700;
+
+    /*ANGOLI*/
+    --angolo-card: 20px;
+
+    /*BORDI*/
+    --borderbottom: 1px solid hsl(30, 10%, 34%);
+
+    /*DISTANZE*/
+    --padding-bottom-box: 40px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--coloreRose50);
+    display: flex;
+    justify-content: center;
+    color: var(--coloreStone600);
+    min-height: 100vh;
+    padding: 124px 20px;
+}
+
+h1 {
+    font-family: var(--fontYoungSerif);
+    color: var(--coloreStone900);
+}
+
+h2 {
+    font-family: var(--fontYoungSerif);
+    color: var(--coloreMarrone);
+}
+
+h3 {
+    font-family: var(--fontOutfit);
+    color: var(--coloreRose800);
+}
+
+ul, ol {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-family: var(--fontOutfit);
+}
+
+li {
+    padding-left: 10px;
+}
+
+p {
+    font-size: var(--paragrafo);
+    font-family: var(--fontOutfit);
+}
+
+table {
+    font-family: var(--fontOutfit);
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 8px 0;
+    border-bottom: var(--borderbottom);
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+.card {
+    max-width: 736px;
+    padding: 40px;
+    background-color: var(--coloreBianco);
+    border-radius: var(--angolo-card);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.hero-img {
+    width: 100%;
+    border-radius: var(--angolo-card);
+}
+
+.tempoPreparazione {
+    background-color: var(--coloreRose50);
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.tempoPreparazione li::marker {
+    color: var(--coloreRose800);
+}
+
+.ingredients {
+    border-bottom: var(--borderbottom);
+    padding-bottom: var(--padding-bottom-box);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.ingredients ul {
+    padding-left: 16px;
+}
+
+.ingredients li::marker {
+    color: var(--coloreMarrone);
+}
+
+.instructions {
+    border-bottom: var(--borderbottom);
+    padding-bottom: var(--padding-bottom-box);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.instructions ol {
+    padding-left: 16px;
+}
+
+.instructions li::marker {
+    color: var(--coloreMarrone);
+    font-weight: var(--peso700);
+}
+
+.nutrition {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.nutrition table td:last-child {
+    color: var(--coloreMarrone);
+    font-weight: var(--peso700);
+}
