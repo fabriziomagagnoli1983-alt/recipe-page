@@ -34,7 +34,7 @@
 }
 
 body {
-    background-color: var(--coloreRose50);
+    background-color: var(--coloreStone150);
     display: flex;
     justify-content: center;
     color: var(--coloreStone600);
